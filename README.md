@@ -16,6 +16,16 @@ AI-powered personal OS prototype: FastAPI + LangGraph agents, Streamlit dashboar
 ### [E-Shop Portal](https://github.com/vaibhavparihar05/E-Shop-Portal)
 Full-stack PHP/MySQL e-commerce application — product catalog, cart, checkout, session-based authentication and role-based admin controls. Capstone via E&ICT Academy, IIT Kanpur.
 
+## What makes this portfolio different
+
+Most fresher portfolios are tutorial clones. Mine is built around problems I actually live:
+
+- **Job hunting** → I built a Job Application Tracker API instead of another to-do app.
+- **A college capstone that aged badly** → I rebuilt E-Shop Portal as a secure v2 and documented exactly what was wrong with v1.
+- **My own growth system** → PIOS, an in-progress personal operating system, designed in public with its thesis in the repo.
+
+Every flagship here has tests, CI, Docker and an honest implemented-vs-roadmap README. I build in public, commit daily with meaningful changes, and label unfinished work as unfinished.
+
 ## Tech stack
 
 - **Languages:** Java, Python, JavaScript, PHP, SQL
