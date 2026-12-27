@@ -10,16 +10,16 @@ I build backend services and full-stack web applications — REST APIs with Spri
 Portfolio: [vaibhavparihar05.github.io](https://vaibhavparihar05.github.io/) · Build log: [BUILD_IN_PUBLIC.md](BUILD_IN_PUBLIC.md)
 
 ### [Job Application Tracker API](https://github.com/vaibhavparihar05/job-tracker-api) — flagship, actively developed
-Spring Boot 3 + Java 21 REST API to track job applications end-to-end: JWT authentication, per-user application CRUD with a status pipeline, search/filter/pagination, follow-up tracking and stats. PostgreSQL + Flyway, Swagger/OpenAPI, JUnit/Mockito tests, Docker Compose, GitHub Actions CI. Now with a React + TypeScript frontend (dashboard, pipeline board, follow-ups) and a cloud platform phase — hardened containers, Terraform AWS design validated, gated build-only CD, not deployed yet.
+Spring Boot 3 + Java 21 REST API to track job applications end-to-end: JWT authentication, per-user application CRUD with a status pipeline, search/filter/pagination, follow-up tracking and stats. PostgreSQL + Flyway, Swagger/OpenAPI, 37 JUnit/Mockito backend tests, Docker Compose, GitHub Actions CI. Now with a React + TypeScript frontend (dashboard, pipeline board, follow-ups; 22 frontend tests) and a cloud platform phase — hardened containers, Terraform AWS design validated, gated build-only CD, not deployed yet.
 
 ### [PIOS — Personal Intelligence Operating System](https://github.com/vaibhavparihar05/AI-ECOSYSTEM-DESIGN-PIOS) — in progress
-Personal OS built in public. Working slice: FastAPI notes/tasks with tags, hybrid lexical + local LSA-embedding search (not transformer embeddings — labelled honestly), a rule-based planner that only ever creates pending approvals (zero execution), daily plan with priority scoring and overload warnings, rich demo UI, 19 tests, CI + CodeQL green. Thesis and roadmap in the repo.
+Personal OS built in public. Working slice: FastAPI notes/tasks with tags, hybrid lexical + local LSA-embedding search (not transformer embeddings — labelled honestly), a rule-based planner that only ever creates pending approvals (zero execution), daily plan with priority scoring and overload warnings, export/import with dry-run preview and dedupe, rich demo UI, 25 tests, CI + CodeQL green. Thesis and roadmap in the repo.
 
 ### [Cloud Cost & Security Guardian](https://github.com/vaibhavparihar05/cloud-cost-security-guardian)
 Python scanner for cloud cost waste and security misconfigurations: 18 rules, CLI/dashboard/alerts, scan diffing and history/trend, 42 tests, CI green. Demo data is synthetic and labelled; AWS/GCP providers are beta/unverified, savings are estimates.
 
 ### [E-Shop Portal](https://github.com/vaibhavparihar05/E-Shop-Portal)
-Full-stack PHP/MySQL e-commerce application, rebuilt as a secure v2 — product catalog with search/filter, session cart and wishlist, GST breakdown, login-required checkout, hashed auth, CSRF, role-based admin controls, Docker, tests and CI. Capstone via E&ICT Academy, IIT Kanpur; v1 preserved and its flaws documented.
+Full-stack PHP/MySQL e-commerce application, rebuilt as a secure v2 — product catalog with search/filter, session cart and wishlist, coupons with GST-aware discount breakdown, product reviews with ratings, login-required checkout, hashed auth, CSRF, role-based admin controls, Docker, 36 tests and CI. Capstone via E&ICT Academy, IIT Kanpur; v1 preserved and its flaws documented.
 
 ## What makes this portfolio different
 
