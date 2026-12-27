@@ -2,7 +2,12 @@
 
 Daily, meaningful progress on a recruiter-ready engineering portfolio. No fake commits, no tutorial clones — tools for problems I actually live.
 
+Portfolio: https://vaibhavparihar05.github.io/
+
 ## Log
+- **2026-12-27** — PIOS search gained local LSA embeddings blended with hybrid lexical ranking (honestly labelled: not transformer embeddings), and a daily-plan endpoint with transparent priority scoring and overload warnings — 19 tests. Job Tracker got a React + TypeScript frontend (dashboard, applications CRUD, drag-and-drop pipeline board, follow-ups; build + tests verified, not deployed yet). E-Shop v2 gained a session wishlist with move-to-cart. Portfolio project cards refreshed to current numbers.
+- **2026-12-26** — Dependabot guardrail on Job Tracker: major springdoc/Spring Boot bumps ignored (springdoc 3.x targets Spring Boot 4; the app runs Boot 3.3.5), incompatible PR closed with explanation, safe minor PR opened instead. PIOS docs finishing commit; CI + CodeQL green. Cloud Cost & Security Guardian reached v0.4.0 — scan history/trend, 18 rules, 42 tests, CI green.
+- **2026-12-25** — Portfolio site live at vaibhavparihar05.github.io (static, truthful, résumé on request). Cloud Cost & Security Guardian launched and pinned (Python scanner, CLI/dashboard/alerts, synthetic demo labelled, AWS/GCP providers beta). PIOS slice: hybrid lexical search (word TF-IDF + character n-grams), rich demo UI, real screenshots. Job Tracker Cloud Platform started at ₹0: hardened containers with healthchecks, Terraform AWS design validated but not applied, gated build-only CD — explicitly not deployed yet. E-Shop Dependabot PR merged with checks passing.
 - **2026-12-24** — Profile README launched; Job Tracker API repo created (flagship Spring Boot build in progress); E-Shop Portal rebuilt as secure v2 (PHP 8.2, PDO, CSRF, hashed auth, admin dashboard, Docker, tests) with v1 preserved and credited; PIOS labelled in progress and parked; auto-merge + Dependabot + daily/weekly automation set up.
 
 ## 30-day topic plan
